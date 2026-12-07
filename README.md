@@ -6,7 +6,7 @@ Team Members: Sara Adel - Zahra Ali - Sahar Abdelwahab - Randa Nabil
 
 The work plan included creating Stories, Videos, Images, and Carousels to increase sales, engagement, and page reach over a 1.5-month timeline.
 
-Sarah: Content planning and coordination, Video and image creation. - Zahra & Sahar: Video and image creation. Sahar: Video creation.
+Sara: Content planning and coordination, Video and image creation. - Zahra & Sahar: Video and image creation. Sahar: Video creation.
 
 Two main objectives: increasing sales by 5–10% throughout the campaign period and increasing page reach. One objective was achieved, while the other could not be accurately measured due to the lack of WhatsApp lead-source tracking to identify where customers came from.
 
